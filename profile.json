@@ -1,0 +1,115 @@
+{
+  "username": "Mirac61",
+  "header": "mirac@github",
+  "logo": "logos/torii.txt",
+  "sections": [
+    {
+      "name": "",
+      "items": [
+        {
+          "key": "OS",
+          "value": "macOS, CachyOS (Hyprland)"
+        },
+        {
+          "key": "Editor",
+          "value": "Ayaz, Neovim (eigene Config)"
+        },
+        {
+          "key": "Terminal",
+          "value": "Ghostty + tmux"
+        },
+        {
+          "key": "Uni",
+          "value": "HS Esslingen, Softwaretechnik"
+        },
+        {
+          "key": "Semester",
+          "value": "5"
+        },
+        {
+          "key": "Ort",
+          "value": "Raum Stuttgart"
+        }
+      ]
+    },
+    {
+      "name": "Stack",
+      "items": [
+        {
+          "key": "Backend",
+          "value": "Go, Java / Spring Boot"
+        },
+        {
+          "key": "Außerdem",
+          "value": "C++, Kotlin"
+        },
+        {
+          "key": "Daten",
+          "value": "PostgreSQL, SQLite"
+        },
+        {
+          "key": "Tools",
+          "value": "Docker, Keycloak, CI/CD"
+        }
+      ]
+    },
+    {
+      "name": "Projekte",
+      "items": [
+        {
+          "key": "VentoryGo",
+          "value": "Rechnungs-Backend (Go, Gin)",
+          "url": "https://github.com/Mirac61/VentoryGo",
+          "icon": "icons/ventorygo.png"
+        },
+        {
+          "key": "Ayaz",
+          "value": "Eigener Editor mit Vim-Motions",
+          "url": "https://github.com/Mirac61/Ayaz",
+          "icon": "icons/ayaz.png"
+        },
+        {
+          "key": "mysh",
+          "value": "Unix-Shell in C++",
+          "url": "https://github.com/Mirac61/mysh",
+          "icon": "icons/mysh.svg"
+        },
+        {
+          "key": "yawntest",
+          "value": "Test-Generator für Go",
+          "url": "https://github.com/Mirac61/yawntest",
+          "icon": "icons/yawntest.svg"
+        },
+        {
+          "key": "Lifelog",
+          "value": "Daten-Dashboard (Go, htmx)",
+          "url": "https://github.com/Mirac61/Lifelog",
+          "icon": "icons/lifelog.svg"
+        }
+      ]
+    },
+    {
+      "name": "Sucht",
+      "items": [
+        {
+          "key": "Werkstudent",
+          "value": "ab sofort"
+        },
+        {
+          "key": "Praxissemester",
+          "value": "SS 2027"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "E-Mail",
+      "url": "mailto:mi.sancak@proton.me"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/mirac-ibrahim-sancak-47917238b"
+    }
+  ]
+}
