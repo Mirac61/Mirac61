@@ -59,20 +59,20 @@ type theme struct {
 
 var themes = map[string]theme{
 	"dark_mode.svg": {
-		void: "#08090a", carbon: "#0f1011", obsidian: "#161718",
-		graphite: "#23252a", smoke: "#383b3f",
-		paper: "#ffffff", mist: "#d0d6e0", fog: "#8a8f98", ash: "#62666d",
-		pillBg: "#161718", pillText: "#d0d6e0",
-		accent: "#e4f222",
-		iris:   "#6366f1",
+		void: "#111111", carbon: "#17191e", obsidian: "#1f2228",
+		graphite: "#2b2f36", smoke: "#44494d",
+		paper: "#ffffff", mist: "#cccccc", fog: "#888888", ash: "#62666d",
+		pillBg: "#1f2228", pillText: "#edeef3",
+		accent: "#3290ff",
+		iris:   "#475ba1",
 	},
 	"light_mode.svg": {
-		void: "#ffffff", carbon: "#f7f8f9", obsidian: "#eef0f3",
-		graphite: "#e2e5ea", smoke: "#cfd4dc",
-		paper: "#08090a", mist: "#2b2f36", fog: "#5c626d", ash: "#8a8f98",
-		pillBg: "#f7f8f9", pillText: "#08090a",
-		accent: "#657000",
-		iris:   "#5b5ef0",
+		void: "#ffffff", carbon: "#f7f8fa", obsidian: "#edeef3",
+		graphite: "#d9dde5", smoke: "#c3c9d3",
+		paper: "#111111", mist: "#44494d", fog: "#62666d", ash: "#888888",
+		pillBg: "#edeef3", pillText: "#44494d",
+		accent: "#475ba1",
+		iris:   "#3290ff",
 	},
 }
 
@@ -287,8 +287,9 @@ func readme(p profile) string {
   <img src="dark_mode.svg" width="100%" alt="` + esc(p.Name+": "+p.Tagline) + `">
 </picture>` + "\n\n")
 
-	b.WriteString("<p align=\"center\">\n<strong>" + esc(p.Tagline) + "</strong><br>\n")
-	b.WriteString(esc(p.Available) + "<br>\n")
+	b.WriteString("<p align=\"center\">\n<strong>" + esc(p.Headline) + "</strong><br>\n")
+	b.WriteString(esc(p.Tagline) + "<br>\n")
+	b.WriteString(esc(p.Available) + "\n</p>\n\n<p align=\"center\">\n")
 	var links []string
 	for _, l := range p.Links {
 		icon := ""
@@ -303,26 +304,45 @@ func readme(p profile) string {
 	}
 	b.WriteString(strings.Join(links, " · ") + "\n</p>\n\n")
 
-	b.WriteString("### Schwerpunkte\n\n")
-	b.WriteString("| Bereich | Technologien |\n| :--- | :--- |\n")
-	for _, item := range p.Stack {
-		fmt.Fprintf(&b, "| %s | %s |\n", item.Key, strings.ReplaceAll(item.Value, ", ", " · "))
-	}
-
-	b.WriteString("\n### Ausgewählte Projekte\n\n")
-	b.WriteString("| Projekt | Beschreibung | Stack |\n| :--- | :--- | :--- |\n")
+	b.WriteString("## Ausgewählte Projekte\n\n")
 	for _, pr := range p.Projects {
+		if !pr.Featured {
+			continue
+		}
 		icon := ""
 		if pr.Icon != "" {
-			icon = fmt.Sprintf(`<img src="%s" width="16" height="16" align="absmiddle" alt=""> `, esc(pr.Icon))
+			icon = fmt.Sprintf(`<img src="%s" width="20" height="20" align="absmiddle" alt=""> `, esc(pr.Icon))
 		}
+		fmt.Fprintf(&b, "<h3><a href=\"%s\">%s%s</a></h3>\n\n", esc(pr.URL), icon, esc(pr.Name))
+		fmt.Fprintf(&b, "%s\n\n", esc(pr.Desc))
 		var tags []string
 		for _, tag := range strings.Split(pr.Tags, "·") {
 			if t := strings.TrimSpace(tag); t != "" {
-				tags = append(tags, "`"+t+"`")
+				tags = append(tags, "`"+esc(t)+"`")
 			}
 		}
-		fmt.Fprintf(&b, "| %s**[%s](%s)** | %s | %s |\n", icon, pr.Name, pr.URL, pr.Desc, strings.Join(tags, " "))
+		fmt.Fprintf(&b, "%s\n\n---\n\n", strings.Join(tags, " "))
+	}
+
+	b.WriteString("## Technischer Schwerpunkt\n\n")
+	for _, item := range p.Stack {
+		var tags []string
+		for _, technology := range strings.Split(item.Value, ",") {
+			if t := strings.TrimSpace(technology); t != "" {
+				tags = append(tags, "`"+esc(t)+"`")
+			}
+		}
+		fmt.Fprintf(&b, "**%s**  %s<br>\n", esc(item.Key), strings.Join(tags, " · "))
+	}
+
+	var otherProjects []string
+	for _, pr := range p.Projects {
+		if !pr.Featured {
+			otherProjects = append(otherProjects, fmt.Sprintf("[%s](%s)", esc(pr.Name), esc(pr.URL)))
+		}
+	}
+	if len(otherProjects) > 0 {
+		fmt.Fprintf(&b, "\nWeitere Projekte: %s\n", strings.Join(otherProjects, " · "))
 	}
 	return b.String()
 }

@@ -9,58 +9,58 @@
 @media (prefers-reduced-motion:reduce){.pulse{animation:none}}
 </style>
 <rect width="880" height="676" rx="12" fill="#ffffff"/>
-<rect x="1" y="1" width="878" height="674" rx="11" fill="none" stroke="#e2e5ea" stroke-width="1"/>
-<circle cx="54" cy="40" r="6" fill="none" stroke="#08090a" stroke-width="1.5"/>
-<path d="M 54 40 L 54 34" stroke="#5b5ef0" stroke-width="1.5"/>
-<text x="68" y="44" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" fill="#08090a">mirac61</text>
-<text x="130" y="44" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#5c626d">/  Softwaretechnik · HS Esslingen · 5. Semester · Raum Stuttgart</text>
-<rect x="642" y="26" width="190" height="28" rx="14" fill="#f7f8f9"/>
-<circle class="pulse" cx="657" cy="40" r="3.5" fill="#657000"/>
-<text x="668" y="44" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" fill="#08090a">Werkstudent · ab sofort</text>
-<line x1="48" y1="70" x2="832" y2="70" stroke="#e2e5ea" stroke-width="1"/>
-<text x="46" y="138" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="500" letter-spacing="-1.15" fill="#08090a">Mirac Sancak</text>
-<text x="48" y="170" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="400" letter-spacing="-0.2" fill="#2b2f36">Backend-Entwicklung mit Go &amp; Java</text>
-<text x="48" y="204" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#5c626d">Ich entwickle APIs und Backend-Systeme mit Go und Java/Spring Boot – von Authentifizierung bis</text>
-<text x="48" y="226" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#5c626d">Docker-Deployment. Nebenbei baue ich eigene Entwicklertools, darunter einen Code-Editor mit</text>
-<text x="48" y="248" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#5c626d">Vim-Motions und eine Unix-Shell in C++. Ab sofort suche ich eine Werkstudentenstelle; für ein</text>
-<text x="48" y="270" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#5c626d">Praxissemester bin ich ab SS 2027 verfügbar.</text>
-<rect x="48" y="318" width="784" height="290" rx="12" fill="#f7f8f9" stroke="#e2e5ea" stroke-width="1"/>
-<path d="M 49 330 Q 49 319 60 319 L 820 319 Q 831 319 831 330 L 831 360 L 49 360 Z" fill="#eef0f3"/>
-<line x1="48" y1="360" x2="832" y2="360" stroke="#e2e5ea" stroke-width="1"/>
-<circle cx="68" cy="339" r="4" fill="#5b5ef0"/>
-<text x="80" y="343" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="500" fill="#2b2f36">Mirac61</text>
-<text x="134" y="343" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#8a8f98">›</text>
-<text x="146" y="343" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#5c626d">Projekte</text>
-<rect x="596" y="329" width="88" height="20" rx="4" fill="#08090a" fill-opacity="0.05"/>
-<text x="604" y="343" font-family="G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#5c626d">4 Projekte</text>
-<text x="814" y="343" font-family="G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" text-anchor="end" fill="#8a8f98">github.com/Mirac61</text>
-<text x="68" y="386" font-family="G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8a8f98">01</text>
-<text x="98" y="386" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="500" fill="#08090a">VentoryGo</text>
-<text x="98" y="406" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#5c626d">Selbst gehostete Rechnungsverwaltung mit Go-API und React-Frontend.</text>
-<rect x="785" y="374" width="27" height="20" rx="4" fill="#eef0f3" stroke="#e2e5ea"/>
-<text x="792" y="388" font-family="G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#2b2f36">Go</text>
-<text x="812" y="406" font-family="G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" text-anchor="end" fill="#8a8f98">Go · Gin · React</text>
-<line x1="49" y1="422" x2="831" y2="422" stroke="#e2e5ea" stroke-width="1"/>
-<text x="68" y="448" font-family="G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8a8f98">02</text>
-<text x="98" y="448" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="500" fill="#08090a">Ayaz</text>
-<text x="98" y="468" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#5c626d">Code-Editor mit Vim-Motions, Markdown-/PDF-Ansicht und Terminal.</text>
-<rect x="785" y="436" width="27" height="20" rx="4" fill="#eef0f3" stroke="#e2e5ea"/>
-<text x="792" y="450" font-family="G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#2b2f36">Go</text>
-<text x="812" y="468" font-family="G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" text-anchor="end" fill="#8a8f98">Go · Wails v3</text>
-<line x1="49" y1="484" x2="831" y2="484" stroke="#e2e5ea" stroke-width="1"/>
-<text x="68" y="510" font-family="G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8a8f98">03</text>
-<text x="98" y="510" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="500" fill="#08090a">mysh</text>
-<text x="98" y="530" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#5c626d">Unix-Shell in C++ mit Pipes, I/O-Umleitung und farbiger Ausgabe.</text>
-<rect x="779" y="498" width="33" height="20" rx="4" fill="#eef0f3" stroke="#e2e5ea"/>
-<text x="786" y="512" font-family="G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#2b2f36">C++</text>
-<text x="812" y="530" font-family="G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" text-anchor="end" fill="#8a8f98">C++ · Pipes · Umleitung</text>
-<line x1="49" y1="546" x2="831" y2="546" stroke="#e2e5ea" stroke-width="1"/>
-<text x="68" y="572" font-family="G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#8a8f98">04</text>
-<text x="98" y="572" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="500" fill="#08090a">activitytracker</text>
-<text x="98" y="592" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#5c626d">Offline-fähiger Android-Tracker mit Spring Boot und Keycloak (Teamprojekt).</text>
-<rect x="759" y="560" width="53" height="20" rx="4" fill="#eef0f3" stroke="#e2e5ea"/>
-<text x="766" y="574" font-family="G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#2b2f36">Kotlin</text>
-<text x="812" y="592" font-family="G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" text-anchor="end" fill="#8a8f98">Kotlin · Spring Boot · Keycloak</text>
-<text x="48" y="642" font-family="G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2" fill="#8a8f98">STACK</text>
-<text x="104" y="642" font-family="G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#5c626d">Go  ·  Java  ·  Spring Boot  ·  C++  ·  Kotlin  ·  PostgreSQL  ·  SQLite  ·  Docker  ·  Keycloak  ·  CI/CD</text>
+<rect x="1" y="1" width="878" height="674" rx="11" fill="none" stroke="#d9dde5" stroke-width="1"/>
+<circle cx="54" cy="40" r="6" fill="none" stroke="#111111" stroke-width="1.5"/>
+<path d="M 54 40 L 54 34" stroke="#3290ff" stroke-width="1.5"/>
+<text x="68" y="44" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500" fill="#111111">mirac61</text>
+<text x="130" y="44" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#62666d">/  Softwaretechnik · HS Esslingen · 5. Semester · Raum Stuttgart</text>
+<rect x="642" y="26" width="190" height="28" rx="14" fill="#edeef3"/>
+<circle class="pulse" cx="657" cy="40" r="3.5" fill="#475ba1"/>
+<text x="668" y="44" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500" fill="#44494d">Werkstudent · ab sofort</text>
+<line x1="48" y1="70" x2="832" y2="70" stroke="#d9dde5" stroke-width="1"/>
+<text x="46" y="138" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="500" letter-spacing="-1.15" fill="#111111">Mirac Sancak</text>
+<text x="48" y="170" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="400" letter-spacing="-0.2" fill="#44494d">Backend-Entwicklung mit Go &amp; Java</text>
+<text x="48" y="204" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#62666d">Ich entwickle APIs und Backend-Systeme mit Go und Java/Spring Boot, von der Authentifizierung</text>
+<text x="48" y="226" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#62666d">bis zum Docker-Deployment. In eigenen Projekten baue ich zudem systemnahe Entwicklertools,</text>
+<text x="48" y="248" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#62666d">darunter einen Code-Editor mit Vim-Motions und eine Unix-Shell in C++. Aktuell suche ich eine</text>
+<text x="48" y="270" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#62666d">Werkstudentenstelle; für ein Praxissemester bin ich ab dem Sommersemester 2027 verfügbar.</text>
+<rect x="48" y="318" width="784" height="290" rx="12" fill="#f7f8fa" stroke="#d9dde5" stroke-width="1"/>
+<path d="M 49 330 Q 49 319 60 319 L 820 319 Q 831 319 831 330 L 831 360 L 49 360 Z" fill="#edeef3"/>
+<line x1="48" y1="360" x2="832" y2="360" stroke="#d9dde5" stroke-width="1"/>
+<circle cx="68" cy="339" r="4" fill="#3290ff"/>
+<text x="80" y="343" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="500" fill="#44494d">Mirac61</text>
+<text x="134" y="343" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#888888">›</text>
+<text x="146" y="343" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#62666d">Projekte</text>
+<rect x="596" y="329" width="88" height="20" rx="4" fill="#111111" fill-opacity="0.05"/>
+<text x="604" y="343" font-family="G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#62666d">4 Projekte</text>
+<text x="814" y="343" font-family="G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" text-anchor="end" fill="#888888">github.com/Mirac61</text>
+<text x="68" y="386" font-family="G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#888888">01</text>
+<text x="98" y="386" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="500" fill="#111111">VentoryGo</text>
+<text x="98" y="406" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#62666d">Selbst gehostete Rechnungsverwaltung mit Go-API und React-Frontend.</text>
+<rect x="785" y="374" width="27" height="20" rx="4" fill="#edeef3" stroke="#d9dde5"/>
+<text x="792" y="388" font-family="G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#44494d">Go</text>
+<text x="812" y="406" font-family="G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" text-anchor="end" fill="#888888">Go · Gin · React</text>
+<line x1="49" y1="422" x2="831" y2="422" stroke="#d9dde5" stroke-width="1"/>
+<text x="68" y="448" font-family="G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#888888">02</text>
+<text x="98" y="448" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="500" fill="#111111">Ayaz</text>
+<text x="98" y="468" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#62666d">Code-Editor mit Vim-Motions, Markdown-/PDF-Ansicht und Terminal.</text>
+<rect x="785" y="436" width="27" height="20" rx="4" fill="#edeef3" stroke="#d9dde5"/>
+<text x="792" y="450" font-family="G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#44494d">Go</text>
+<text x="812" y="468" font-family="G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" text-anchor="end" fill="#888888">Go · Wails v3</text>
+<line x1="49" y1="484" x2="831" y2="484" stroke="#d9dde5" stroke-width="1"/>
+<text x="68" y="510" font-family="G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#888888">03</text>
+<text x="98" y="510" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="500" fill="#111111">mysh</text>
+<text x="98" y="530" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#62666d">Unix-Shell in C++ mit Pipes, I/O-Umleitung und farbiger Ausgabe.</text>
+<rect x="779" y="498" width="33" height="20" rx="4" fill="#edeef3" stroke="#d9dde5"/>
+<text x="786" y="512" font-family="G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#44494d">C++</text>
+<text x="812" y="530" font-family="G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" text-anchor="end" fill="#888888">C++ · Pipes · Umleitung</text>
+<line x1="49" y1="546" x2="831" y2="546" stroke="#d9dde5" stroke-width="1"/>
+<text x="68" y="572" font-family="G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#888888">04</text>
+<text x="98" y="572" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="500" fill="#111111">activitytracker</text>
+<text x="98" y="592" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#62666d">Offline-fähiger Android-Tracker mit Spring Boot und Keycloak (Teamprojekt).</text>
+<rect x="759" y="560" width="53" height="20" rx="4" fill="#edeef3" stroke="#d9dde5"/>
+<text x="766" y="574" font-family="G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#44494d">Kotlin</text>
+<text x="812" y="592" font-family="G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" text-anchor="end" fill="#888888">Kotlin · Spring Boot · Keycloak</text>
+<text x="48" y="642" font-family="G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.2" fill="#888888">STACK</text>
+<text x="104" y="642" font-family="G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#62666d">Go  ·  Java  ·  Spring Boot  ·  C++  ·  Kotlin  ·  PostgreSQL  ·  SQLite  ·  Docker  ·  Keycloak  ·  CI/CD</text>
 </svg>

@@ -6,27 +6,54 @@
 </picture>
 
 <p align="center">
-<strong>Softwaretechnik · HS Esslingen · 5. Semester · Raum Stuttgart</strong><br>
-Werkstudent ab sofort · Praxissemester ab SS 2027<br>
+<strong>Backend-Entwicklung mit Go &amp; Java</strong><br>
+Softwaretechnik · HS Esslingen · 5. Semester · Raum Stuttgart<br>
+Werkstudent ab sofort · Praxissemester ab SS 2027
+</p>
+
+<p align="center">
 <img src="icons/email.svg" width="16" height="16" align="absmiddle" alt=""> [mi.sancak@proton.me](mailto:mi.sancak@proton.me) · <img src="icons/linkedin.svg" width="16" height="16" align="absmiddle" alt=""> [LinkedIn](https://www.linkedin.com/in/mirac-ibrahim-sancak-47917238b)
 </p>
 
-### Schwerpunkte
+## Ausgewählte Projekte
 
-| Bereich | Technologien |
-| :--- | :--- |
-| Backend | Go · Java / Spring Boot |
-| Außerdem | C++ · Kotlin |
-| Daten | PostgreSQL · SQLite |
-| Tools | Docker · Keycloak · CI/CD |
+<h3><a href="https://github.com/Mirac61/VentoryGo"><img src="icons/ventorygo.png" width="20" height="20" align="absmiddle" alt=""> VentoryGo</a></h3>
 
-### Ausgewählte Projekte
+Selbst gehostete Rechnungsverwaltung mit Go-API und React-Frontend.
 
-| Projekt | Beschreibung | Stack |
-| :--- | :--- | :--- |
-| <img src="icons/ventorygo.png" width="16" height="16" align="absmiddle" alt=""> **[VentoryGo](https://github.com/Mirac61/VentoryGo)** | Selbst gehostete Rechnungsverwaltung mit Go-API und React-Frontend. | `Go` `Gin` `React` |
-| <img src="icons/ayaz.png" width="16" height="16" align="absmiddle" alt=""> **[Ayaz](https://github.com/Mirac61/Ayaz)** | Code-Editor mit Vim-Motions, Markdown-/PDF-Ansicht und Terminal. | `Go` `Wails v3` |
-| <img src="icons/mysh.svg" width="16" height="16" align="absmiddle" alt=""> **[mysh](https://github.com/Mirac61/mysh)** | Unix-Shell in C++ mit Pipes, I/O-Umleitung und farbiger Ausgabe. | `C++` `Pipes` `Umleitung` |
-| **[activitytracker](https://github.com/Mirac61/activitytracker)** | Offline-fähiger Android-Tracker mit Spring Boot und Keycloak (Teamprojekt). | `Kotlin` `Spring Boot` `Keycloak` |
-| <img src="icons/yawntest.svg" width="16" height="16" align="absmiddle" alt=""> **[yawntest](https://github.com/Mirac61/yawntest)** | Test-Generator für Go-Code. | `Go` `Tests` |
-| <img src="icons/lifelog.svg" width="16" height="16" align="absmiddle" alt=""> **[Lifelog](https://github.com/Mirac61/Lifelog)** | Persönliches Daten-Dashboard mit Go-Backend, htmx und SQLite. | `Go` `htmx` `SQLite` |
+`Go` `Gin` `React`
+
+---
+
+<h3><a href="https://github.com/Mirac61/Ayaz"><img src="icons/ayaz.png" width="20" height="20" align="absmiddle" alt=""> Ayaz</a></h3>
+
+Code-Editor mit Vim-Motions, Markdown-/PDF-Ansicht und Terminal.
+
+`Go` `Wails v3`
+
+---
+
+<h3><a href="https://github.com/Mirac61/mysh"><img src="icons/mysh.svg" width="20" height="20" align="absmiddle" alt=""> mysh</a></h3>
+
+Unix-Shell in C++ mit Pipes, I/O-Umleitung und farbiger Ausgabe.
+
+`C++` `Pipes` `Umleitung`
+
+---
+
+<h3><a href="https://github.com/Mirac61/activitytracker">activitytracker</a></h3>
+
+Offline-fähiger Android-Tracker mit Spring Boot und Keycloak (Teamprojekt).
+
+`Kotlin` `Spring Boot` `Keycloak`
+
+---
+
+## Technischer Schwerpunkt
+
+**Backend**  `Go` · `Java / Spring Boot`<br>
+**Außerdem**  `C++` · `Kotlin`<br>
+**Daten**  `PostgreSQL` · `SQLite`<br>
+**Tools**  `Docker` · `Keycloak` · `CI/CD`<br>
+
+Weitere Projekte: [yawntest](https://github.com/Mirac61/yawntest) · [Lifelog](https://github.com/Mirac61/Lifelog)
