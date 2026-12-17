@@ -20,10 +20,10 @@
 <line x1="48" y1="70" x2="832" y2="70" stroke="#e2e5ea" stroke-width="1"/>
 <text x="46" y="138" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="500" letter-spacing="-1.15" fill="#08090a">Mirac Sancak</text>
 <text x="48" y="170" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="400" letter-spacing="-0.2" fill="#2b2f36">Backend-Entwicklung mit Go &amp; Java</text>
-<text x="48" y="204" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#5c626d">Ich entwickle APIs und Backend-Systeme mit Go und Java/Spring Boot – von Authentifizierung bis</text>
-<text x="48" y="226" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#5c626d">Docker-Deployment. Nebenbei baue ich eigene Entwicklertools, darunter einen Code-Editor mit</text>
-<text x="48" y="248" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#5c626d">Vim-Motions und eine Unix-Shell in C++. Ab sofort suche ich eine Werkstudentenstelle; für ein</text>
-<text x="48" y="270" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#5c626d">Praxissemester bin ich ab SS 2027 verfügbar.</text>
+<text x="48" y="204" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#5c626d">Ich entwickle APIs und Backend-Systeme mit Go und Java/Spring Boot, von der Authentifizierung</text>
+<text x="48" y="226" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#5c626d">bis zum Docker-Deployment. In eigenen Projekten baue ich zudem systemnahe Entwicklertools,</text>
+<text x="48" y="248" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#5c626d">darunter einen Code-Editor mit Vim-Motions und eine Unix-Shell in C++. Aktuell suche ich eine</text>
+<text x="48" y="270" font-family="'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#5c626d">Werkstudentenstelle; für ein Praxissemester bin ich ab dem Sommersemester 2027 verfügbar.</text>
 <rect x="48" y="318" width="784" height="290" rx="12" fill="#f7f8f9" stroke="#e2e5ea" stroke-width="1"/>
 <path d="M 49 330 Q 49 319 60 319 L 820 319 Q 831 319 831 330 L 831 360 L 49 360 Z" fill="#eef0f3"/>
 <line x1="48" y1="360" x2="832" y2="360" stroke="#e2e5ea" stroke-width="1"/>
