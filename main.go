@@ -1,87 +1,101 @@
-// Builds the profile card (dark_mode.svg, light_mode.svg) and README.md from profile.json.
+// Builds the profile poster (dark_mode.svg, light_mode.svg) and README.md from profile.json.
 // Edit profile.json, then run `go run .`. The GitHub Action does the same daily
-// with GITHUB_TOKEN so the stats stay current.
+// so the generated files stay in sync.
 package main
 
 import (
-	"bytes"
+	"encoding/base64"
 	"encoding/json"
 	"fmt"
 	"html"
-	"net/http"
 	"os"
 	"strings"
 	"unicode/utf8"
 )
 
-const (
-	fontSize = 16
-	lineH    = 21
-	charW    = 9.63 // advance width of a 16px monospace glyph
-	padX     = 34
-	padY     = 58
-	gapCols  = 5
-	infoCols = 56
-	keyCols  = 17
-)
-
-type item struct {
+type kv struct {
 	Key   string `json:"key"`
 	Value string `json:"value"`
-	URL   string `json:"url,omitempty"`
-	Icon  string `json:"icon,omitempty"`
 }
 
-type section struct {
-	Name  string `json:"name"`
-	Items []item `json:"items"`
+type project struct {
+	Name     string `json:"name"`
+	Lang     string `json:"lang"`
+	URL      string `json:"url"`
+	Icon     string `json:"icon,omitempty"`
+	Desc     string `json:"desc"`
+	Tags     string `json:"tags"`
+	Featured bool   `json:"featured"`
 }
 
 type link struct {
 	Label string `json:"label"`
 	URL   string `json:"url"`
+	Icon  string `json:"icon,omitempty"`
 }
 
 type profile struct {
-	Username string    `json:"username"`
-	Header   string    `json:"header"`
-	Logo     string    `json:"logo"`
-	Sections []section `json:"sections"`
-	Links    []link    `json:"links"`
+	Username  string    `json:"username"`
+	Name      string    `json:"name"`
+	Headline  string    `json:"headline"`
+	Tagline   string    `json:"tagline"`
+	Intro     string    `json:"intro"`
+	Available string    `json:"available"`
+	Status    []kv      `json:"status"`
+	Stack     []kv      `json:"stack"`
+	StackLine string    `json:"stackline"`
+	Projects  []project `json:"projects"`
+	Links     []link    `json:"links"`
 }
 
+// Linear Style Reference tokens (Void -> Carbon -> Obsidian -> Graphite)
 type theme struct {
-	bg, border, title, header, key, value, dots string
-	logo                                        [2]string // gradient from top to bottom
-	accents                                     []string  // one per section, cycled
+	void, carbon, obsidian, graphite, smoke string
+	paper, mist, fog, ash                   string
+	pillBg, pillText                        string
+	accent                                  string
+	iris                                    string
 }
 
-// Kanagawa palette: "wave" for dark, "lotus" for light.
 var themes = map[string]theme{
 	"dark_mode.svg": {
-		bg: "#1f1f28", border: "#363646", title: "#e46876", header: "#957fb8",
-		key: "#7e9cd8", value: "#dcd7ba", dots: "#54546d",
-		logo:    [2]string{"#e46876", "#c34043"},
-		accents: []string{"#98bb6c", "#e6c384", "#d27e99", "#ffa066"},
+		void: "#08090a", carbon: "#0f1011", obsidian: "#161718",
+		graphite: "#23252a", smoke: "#383b3f",
+		paper: "#ffffff", mist: "#d0d6e0", fog: "#8a8f98", ash: "#62666d",
+		pillBg: "#161718", pillText: "#d0d6e0",
+		accent: "#e4f222",
+		iris:   "#6366f1",
 	},
 	"light_mode.svg": {
-		bg: "#f7f3df", border: "#e5dfc0", title: "#c84053", header: "#624c83",
-		key: "#4d699b", value: "#545464", dots: "#a6a69c",
-		logo:    [2]string{"#d7474b", "#c84053"},
-		accents: []string{"#6f894e", "#77713f", "#b35b79", "#cc6d00"},
+		void: "#ffffff", carbon: "#f7f8f9", obsidian: "#eef0f3",
+		graphite: "#e2e5ea", smoke: "#cfd4dc",
+		paper: "#08090a", mist: "#2b2f36", fog: "#5c626d", ash: "#8a8f98",
+		pillBg: "#f7f8f9", pillText: "#08090a",
+		accent: "#657000",
+		iris:   "#5b5ef0",
 	},
 }
 
-type stats struct{ repos, stars, contributions, followers string }
+const (
+	W    = 880
+	sans = "'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+	mono = "G, 'Geist Mono', 'Berkeley Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+)
 
-// row is one line of the info column: a section divider, a key/value pair,
-// a pair of pairs (stats) or, if everything is empty, a blank line.
-type row struct {
-	divider    string
-	header     bool
-	accent     int
-	key, value string
-	pair       *[2]item
+var fontFiles = map[int]string{
+	300: "fonts/geist-mono-light.woff2",
+	400: "fonts/geist-mono-regular.woff2",
+	500: "fonts/geist-mono-medium.woff2",
+}
+
+func fontCSS() string {
+	var b strings.Builder
+	for _, w := range []int{300, 400, 500} {
+		data, err := os.ReadFile(fontFiles[w])
+		check(err)
+		fmt.Fprintf(&b, "@font-face{font-family:G;font-weight:%d;src:url(data:font/woff2;base64,%s) format('woff2')}\n", w, base64.StdEncoding.EncodeToString(data))
+	}
+	return b.String()
 }
 
 func main() {
@@ -90,210 +104,227 @@ func main() {
 	var p profile
 	check(json.Unmarshal(raw, &p))
 
-	logoRaw, err := os.ReadFile(p.Logo)
-	check(err)
-	logo := strings.Split(strings.TrimRight(string(logoRaw), "\n"), "\n")
-
-	rows := buildRows(p, fetchStats(p.Username))
+	css := fontCSS()
 	for file, t := range themes {
-		check(os.WriteFile(file, []byte(render(t, logo, rows)), 0o644))
+		check(os.WriteFile(file, []byte(render(t, p, css)), 0o644))
 	}
 	check(os.WriteFile("README.md", []byte(readme(p)), 0o644))
 }
 
-func buildRows(p profile, s stats) []row {
-	rows := []row{{divider: p.Header, header: true}}
-	for i, sec := range p.Sections {
-		if i > 0 {
-			rows = append(rows, row{}, row{divider: sec.Name, accent: i - 1})
-		}
-		for _, it := range sec.Items {
-			rows = append(rows, row{key: it.Key, value: it.Value})
-		}
-	}
-	return append(rows,
-		row{}, row{divider: "GitHub", accent: len(p.Sections) - 1},
-		row{pair: &[2]item{{Key: "Repos", Value: s.repos}, {Key: "Stars", Value: s.stars}}},
-		row{pair: &[2]item{{Key: "Beiträge/Jahr", Value: s.contributions}, {Key: "Follower", Value: s.followers}}},
-	)
+func esc(s string) string { return html.EscapeString(s) }
+
+func shortURL(u string) string {
+	u = strings.TrimPrefix(u, "mailto:")
+	u = strings.TrimPrefix(u, "https://")
+	return strings.TrimPrefix(u, "www.")
 }
 
-func render(t theme, logo []string, rows []row) string {
-	logoCols := 0
-	for _, l := range logo {
-		logoCols = max(logoCols, utf8.RuneCountInString(l))
-	}
-	n := max(len(logo), len(rows))
-	totalCols := float64(logoCols + gapCols + infoCols)
-	width := padX*2 + int(totalCols*charW+0.5)
-	height := padY + n*lineH + 22
-	infoX := padX + float64(logoCols+gapCols)*charW
-	// centre the logo vertically next to the info column
-	logoY := padY + (len(rows)-len(logo))*lineH/2
-
-	var b strings.Builder
-	fmt.Fprintf(&b, `<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="0 0 %d %d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="%dpx">`+"\n", width, height, width, height, fontSize)
-	b.WriteString("<title>Mirac – Profil</title>\n")
-	fmt.Fprintf(&b, `<defs><linearGradient id="logo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="%s"/><stop offset="1" stop-color="%s"/></linearGradient></defs>`+"\n", t.logo[0], t.logo[1])
-
-	// Frame like the TUI panes on the portfolio site: rounded border, title sitting in the top edge.
-	title := " ~/mirac61 "
-	fmt.Fprintf(&b, `<rect x="1" y="11" width="%d" height="%d" rx="14" fill="%s" stroke="%s" stroke-width="1.5"/>`+"\n", width-2, height-12, t.bg, t.border)
-	fmt.Fprintf(&b, `<rect x="24" y="9" width="%.1f" height="5" fill="%s"/>`+"\n", float64(utf8.RuneCountInString(title))*charW*0.875, t.bg)
-	fmt.Fprintf(&b, `<text x="24" y="16" font-size="14px" fill="%s" xml:space="preserve">%s</text>`+"\n", t.title, title)
-
-	// textLength pins every logo row to the grid even if the viewer's font
-	// falls back to another font for braille or block characters.
-	logoW := float64(logoCols) * charW
-	fmt.Fprintf(&b, `<g fill="url(#logo)">`+"\n")
-	for i, l := range logo {
-		fmt.Fprintf(&b, `<text x="%d" y="%d" textLength="%.1f" lengthAdjust="spacingAndGlyphs" xml:space="preserve">%s</text>`+"\n",
-			padX, logoY+i*lineH, logoW*float64(utf8.RuneCountInString(l))/float64(logoCols), html.EscapeString(l))
-	}
-	b.WriteString("</g>\n")
-
-	fmt.Fprintf(&b, `<text xml:space="preserve" fill="%s">`+"\n", t.value)
-	for i, r := range rows {
-		y := padY + i*lineH
-		var content string
+func wrap(s string, n int) []string {
+	var lines []string
+	cur := ""
+	for _, w := range strings.Fields(s) {
 		switch {
-		case r.divider != "":
-			content = divider(t, r)
-		case r.pair != nil:
-			half := infoCols / 2
-			content = kv(t, r.pair[0].Key, r.pair[0].Value, half-3, keyCols) +
-				fmt.Sprintf(`<tspan fill="%s"> │ </tspan>`, t.dots) +
-				kv(t, r.pair[1].Key, r.pair[1].Value, half, 10)
-		case r.key != "":
-			content = kv(t, r.key, r.value, infoCols, keyCols)
+		case cur == "":
+			cur = w
+		case utf8.RuneCountInString(cur)+1+utf8.RuneCountInString(w) > n:
+			lines = append(lines, cur)
+			cur = w
 		default:
-			continue
+			cur += " " + w
 		}
-		fmt.Fprintf(&b, `<tspan x="%.1f" y="%d">%s</tspan>`+"\n", infoX, y, content)
 	}
-	b.WriteString("</text>\n</svg>\n")
-	return b.String()
-}
-
-// kv renders "key: ....... value" so all values start in the same column.
-func kv(t theme, key, value string, total, keyWidth int) string {
-	k := key + ":"
-	dots := max(1, keyWidth-utf8.RuneCountInString(k))
-	used := utf8.RuneCountInString(k) + 1 + dots + 1 + utf8.RuneCountInString(value)
-	pad := strings.Repeat(" ", max(0, total-used))
-	return fmt.Sprintf(`<tspan fill="%s">%s</tspan> <tspan fill="%s">%s</tspan> %s%s`,
-		t.key, html.EscapeString(k), t.dots, strings.Repeat(".", dots), html.EscapeString(value), pad)
-}
-
-func divider(t theme, r row) string {
-	label, weight, color := "- "+r.divider+" ", "", t.accents[r.accent%len(t.accents)]
-	if r.header {
-		label, weight, color = r.divider+" ", ` font-weight="700"`, t.header
+	if cur != "" {
+		lines = append(lines, cur)
 	}
-	rule := strings.Repeat("─", infoCols-utf8.RuneCountInString(label))
-	return fmt.Sprintf(`<tspan fill="%s"%s>%s</tspan><tspan fill="%s">%s</tspan>`,
-		color, weight, html.EscapeString(label), t.dots, rule)
+	return lines
 }
 
-// readme writes the card plus a link row below it: GitHub shows SVGs as plain
-// images, so links inside the card itself would not be clickable.
+func truncate(s string, max int) string {
+	r := []rune(s)
+	if len(r) <= max {
+		return s
+	}
+	return strings.TrimSpace(string(r[:max-1])) + "…"
+}
+
+func render(t theme, p profile, css string) string {
+	var b strings.Builder
+	w := func(f string, a ...any) { fmt.Fprintf(&b, f+"\n", a...) }
+
+	const (
+		px     = 48
+		innerW = W - 2*px // 784px
+	)
+
+	// 1. TOP NAV BAR (transparent over Void canvas)
+	w(`<circle cx="%d" cy="40" r="6" fill="none" stroke="%s" stroke-width="1.5"/>`, px+6, t.paper)
+	w(`<path d="M %d 40 L %d 34" stroke="%s" stroke-width="1.5"/>`, px+6, px+6, t.iris)
+	w(`<text x="%d" y="44" font-family="%s" font-size="13" font-weight="500" fill="%s">%s</text>`, px+20, sans, t.paper, esc(strings.ToLower(p.Username)))
+	w(`<text x="%d" y="44" font-family="%s" font-size="13" fill="%s">/  %s</text>`, px+82, sans, t.fog, esc(p.Tagline))
+
+	// Right-aligned Linear high-contrast Pill CTA
+	pillText := "Offen für Anfragen"
+	if len(p.Status) > 0 {
+		pillText = p.Status[0].Key + " · " + p.Status[0].Value
+	}
+	pillW := 190
+	pillX := W - px - pillW
+	w(`<rect x="%d" y="26" width="%d" height="28" rx="14" fill="%s"/>`, pillX, pillW, t.pillBg)
+	w(`<circle class="pulse" cx="%d" cy="40" r="3.5" fill="%s"/>`, pillX+15, t.accent)
+	w(`<text x="%d" y="44" font-family="%s" font-size="12" font-weight="500" fill="%s">%s</text>`, pillX+26, sans, t.pillText, pillText)
+
+	// Hairline divider under nav
+	w(`<line x1="%d" y1="70" x2="%d" y2="70" stroke="%s" stroke-width="1"/>`, px, W-px, t.graphite)
+
+	// 2. HERO BLOCK (Linear tight tracking -0.022em, weight 500)
+	w(`<text x="%d" y="138" font-family="%s" font-size="52" font-weight="500" letter-spacing="-1.15" fill="%s">%s</text>`, px-2, sans, t.paper, esc(p.Name))
+	w(`<text x="%d" y="170" font-family="%s" font-size="17" font-weight="400" letter-spacing="-0.2" fill="%s">%s</text>`, px, sans, t.mist, esc(p.Headline))
+
+	y := 204
+	for _, l := range wrap(p.Intro, 94) {
+		w(`<text x="%d" y="%d" font-family="%s" font-size="14" fill="%s">%s</text>`, px, y, sans, t.fog, esc(l))
+		y += 22
+	}
+
+	// 3. PRODUCT UI FRAME (Linear Workspace / Issue-List Showcase)
+	y += 26
+	var featured []project
+	for _, pr := range p.Projects {
+		if pr.Featured && len(featured) < 4 {
+			featured = append(featured, pr)
+		}
+	}
+
+	const (
+		headerH = 42
+		rowH    = 62
+	)
+	frameH := headerH + len(featured)*rowH
+
+	w(`<rect x="%d" y="%d" width="%d" height="%d" rx="12" fill="%s" stroke="%s" stroke-width="1"/>`, px, y, innerW, frameH, t.carbon, t.graphite)
+
+	// Workspace Window Header (Obsidian #161718 top strip)
+	w(`<path d="M %d %d Q %d %d %d %d L %d %d Q %d %d %d %d L %d %d L %d %d Z" fill="%s"/>`,
+		px+1, y+12, px+1, y+1, px+12, y+1,
+		px+innerW-12, y+1, px+innerW-1, y+1, px+innerW-1, y+12,
+		px+innerW-1, y+headerH, px+1, y+headerH, t.obsidian)
+	w(`<line x1="%d" y1="%d" x2="%d" y2="%d" stroke="%s" stroke-width="1"/>`, px, y+headerH, px+innerW, y+headerH, t.graphite)
+
+	// Header left: Workspace breadcrumb
+	w(`<circle cx="%d" cy="%d" r="4" fill="%s"/>`, px+20, y+21, t.iris)
+	w(`<text x="%d" y="%d" font-family="%s" font-size="12.5" font-weight="500" fill="%s">Mirac61</text>`, px+32, y+25, sans, t.mist)
+	w(`<text x="%d" y="%d" font-family="%s" font-size="12" fill="%s">›</text>`, px+86, y+25, sans, t.ash)
+	w(`<text x="%d" y="%d" font-family="%s" font-size="12.5" fill="%s">Projekte</text>`, px+98, y+25, sans, t.fog)
+
+	// Header right: selected-project count + GitHub handle
+	w(`<rect x="%d" y="%d" width="88" height="20" rx="4" fill="%s" fill-opacity="0.05"/>`, px+innerW-236, y+11, t.paper)
+	w(`<text x="%d" y="%d" font-family="%s" font-size="11" fill="%s">%d Projekte</text>`, px+innerW-228, y+25, mono, t.fog, len(featured))
+	w(`<text x="%d" y="%d" font-family="%s" font-size="11" text-anchor="end" fill="%s">github.com/%s</text>`, px+innerW-18, y+25, mono, t.ash, esc(p.Username))
+
+	// Project rows
+	ry := y + headerH
+	for i, pr := range featured {
+		if i > 0 {
+			w(`<line x1="%d" y1="%d" x2="%d" y2="%d" stroke="%s" stroke-width="1"/>`, px+1, ry, px+innerW-1, ry, t.graphite)
+		}
+
+		// Numbered project index instead of a decorative issue identifier.
+		w(`<text x="%d" y="%d" font-family="%s" font-size="11.5" fill="%s">%02d</text>`, px+20, ry+26, mono, t.ash, i+1)
+
+		// Project Title (Paper, weight 500)
+		w(`<text x="%d" y="%d" font-family="%s" font-size="14" font-weight="500" fill="%s">%s</text>`, px+50, ry+26, sans, t.paper, esc(pr.Name))
+
+		// One-line Description below title (Fog)
+		w(`<text x="%d" y="%d" font-family="%s" font-size="12.5" fill="%s">%s</text>`, px+50, ry+46, sans, t.fog, esc(truncate(pr.Desc, 78)))
+
+		// Neutral language badge
+		langW := int(float64(utf8.RuneCountInString(pr.Lang))*6.6) + 14
+		langX := px + innerW - 20 - langW
+		w(`<rect x="%d" y="%d" width="%d" height="20" rx="4" fill="%s" stroke="%s"/>`, langX, ry+14, langW, t.obsidian, t.graphite)
+		w(`<text x="%d" y="%d" font-family="%s" font-size="10.5" fill="%s">%s</text>`, langX+7, ry+28, mono, t.mist, esc(pr.Lang))
+
+		// Secondary stack tags (subtle mono right-aligned below language)
+		w(`<text x="%d" y="%d" font-family="%s" font-size="10.5" text-anchor="end" fill="%s">%s</text>`, px+innerW-20, ry+46, mono, t.ash, esc(pr.Tags))
+
+		ry += rowH
+	}
+
+	// 4. BOTTOM TECH STACK STRIP
+	y += frameH + 34
+	w(`<text x="%d" y="%d" font-family="%s" font-size="10.5" letter-spacing="1.2" fill="%s">STACK</text>`, px, y, mono, t.ash)
+
+	var stackItems []string
+	for _, raw := range strings.Split(p.StackLine, "·") {
+		if s := strings.TrimSpace(raw); s != "" {
+			stackItems = append(stackItems, s)
+		}
+	}
+	w(`<text x="%d" y="%d" font-family="%s" font-size="12" fill="%s">%s</text>`, px+56, y, mono, t.fog, esc(strings.Join(stackItems, "  ·  ")))
+
+	height := y + 34
+
+	var out strings.Builder
+	fmt.Fprintf(&out, `<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="0 0 %d %d">`+"\n", W, height, W, height)
+	fmt.Fprintf(&out, "<title>%s – Profil</title>\n", esc(p.Name))
+	out.WriteString("<style>\n" + css + `.pulse{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.3}}
+@media (prefers-reduced-motion:reduce){.pulse{animation:none}}
+</style>` + "\n")
+
+	fmt.Fprintf(&out, `<rect width="%d" height="%d" rx="12" fill="%s"/>`+"\n", W, height, t.void)
+	fmt.Fprintf(&out, `<rect x="1" y="1" width="%d" height="%d" rx="11" fill="none" stroke="%s" stroke-width="1"/>`+"\n", W-2, height-2, t.graphite)
+	out.WriteString(b.String())
+	out.WriteString("</svg>\n")
+	return out.String()
+}
+
 func readme(p profile) string {
 	var b strings.Builder
 	b.WriteString("<!-- Wird aus profile.json erzeugt. Änderungen dort machen, nicht hier. -->\n")
 	b.WriteString(`<picture>
   <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
   <source media="(prefers-color-scheme: light)" srcset="light_mode.svg">
-  <img src="dark_mode.svg" width="100%" alt="` + html.EscapeString(alt(p)) + `">
+  <img src="dark_mode.svg" width="100%" alt="` + esc(p.Name+": "+p.Tagline) + `">
 </picture>` + "\n\n")
 
-	var projects []string
-	for _, sec := range p.Sections {
-		for _, it := range sec.Items {
-			if it.URL != "" {
-				icon := ""
-				if it.Icon != "" {
-					icon = fmt.Sprintf(`<img src="%s" width="20" height="20" align="absmiddle" alt=""> `, html.EscapeString(it.Icon))
-				}
-				projects = append(projects, fmt.Sprintf(`<a href="%s">%s<b>%s</b></a>`, html.EscapeString(it.URL), icon, html.EscapeString(it.Key)))
+	b.WriteString("<p align=\"center\">\n<strong>" + esc(p.Tagline) + "</strong><br>\n")
+	b.WriteString(esc(p.Available) + "<br>\n")
+	var links []string
+	for _, l := range p.Links {
+		icon := ""
+		if l.Icon != "" {
+			icon = fmt.Sprintf(`<img src="%s" width="16" height="16" align="absmiddle" alt=""> `, esc(l.Icon))
+		}
+		label := l.Label
+		if strings.HasPrefix(l.URL, "mailto:") {
+			label = shortURL(l.URL)
+		}
+		links = append(links, fmt.Sprintf("%s[%s](%s)", icon, label, l.URL))
+	}
+	b.WriteString(strings.Join(links, " · ") + "\n</p>\n\n")
+
+	b.WriteString("### Schwerpunkte\n\n")
+	b.WriteString("| Bereich | Technologien |\n| :--- | :--- |\n")
+	for _, item := range p.Stack {
+		fmt.Fprintf(&b, "| %s | %s |\n", item.Key, strings.ReplaceAll(item.Value, ", ", " · "))
+	}
+
+	b.WriteString("\n### Ausgewählte Projekte\n\n")
+	b.WriteString("| Projekt | Beschreibung | Stack |\n| :--- | :--- | :--- |\n")
+	for _, pr := range p.Projects {
+		icon := ""
+		if pr.Icon != "" {
+			icon = fmt.Sprintf(`<img src="%s" width="16" height="16" align="absmiddle" alt=""> `, esc(pr.Icon))
+		}
+		var tags []string
+		for _, tag := range strings.Split(pr.Tags, "·") {
+			if t := strings.TrimSpace(tag); t != "" {
+				tags = append(tags, "`"+t+"`")
 			}
 		}
-	}
-	if len(projects) > 0 {
-		b.WriteString(`<p align="center">` + strings.Join(projects, " &nbsp;&nbsp;&nbsp; ") + "</p>\n")
-	}
-	if len(p.Links) > 0 {
-		var links []string
-		for _, l := range p.Links {
-			links = append(links, fmt.Sprintf(`<a href="%s">%s</a>`, html.EscapeString(l.URL), html.EscapeString(l.Label)))
-		}
-		b.WriteString(`<p align="center"><sub>` + strings.Join(links, " &nbsp;·&nbsp; ") + "</sub></p>\n")
+		fmt.Fprintf(&b, "| %s**[%s](%s)** | %s | %s |\n", icon, pr.Name, pr.URL, pr.Desc, strings.Join(tags, " "))
 	}
 	return b.String()
-}
-
-// alt describes the card for screen readers, since the SVG itself is an image.
-func alt(p profile) string {
-	var parts []string
-	for _, sec := range p.Sections {
-		for _, it := range sec.Items {
-			parts = append(parts, it.Key+": "+it.Value)
-		}
-	}
-	return strings.Join(parts, "; ")
-}
-
-// fetchStats asks the GitHub GraphQL API for public numbers. Without a token
-// (local preview) it shows dashes instead of failing.
-func fetchStats(login string) stats {
-	fallback := stats{"–", "–", "–", "–"}
-	token := os.Getenv("GITHUB_TOKEN")
-	if token == "" {
-		return fallback
-	}
-	query := `query($login:String!){user(login:$login){
-		followers{totalCount}
-		repositories(ownerAffiliations:OWNER,privacy:PUBLIC,first:100){totalCount nodes{stargazerCount}}
-		contributionsCollection{contributionCalendar{totalContributions}}}}`
-	body, _ := json.Marshal(map[string]any{"query": query, "variables": map[string]string{"login": login}})
-
-	req, _ := http.NewRequest("POST", "https://api.github.com/graphql", bytes.NewReader(body))
-	req.Header.Set("Authorization", "Bearer "+token)
-	resp, err := http.DefaultClient.Do(req)
-	if err != nil {
-		fmt.Fprintln(os.Stderr, "stats:", err)
-		return fallback
-	}
-	defer resp.Body.Close()
-
-	var r struct {
-		Data struct {
-			User *struct {
-				Followers    struct{ TotalCount int }
-				Repositories struct {
-					TotalCount int
-					Nodes      []struct{ StargazerCount int }
-				}
-				ContributionsCollection struct {
-					ContributionCalendar struct{ TotalContributions int }
-				}
-			}
-		}
-	}
-	if err := json.NewDecoder(resp.Body).Decode(&r); err != nil || r.Data.User == nil {
-		fmt.Fprintln(os.Stderr, "stats: keine Daten", err)
-		return fallback
-	}
-	u := r.Data.User
-	stars := 0
-	for _, n := range u.Repositories.Nodes {
-		stars += n.StargazerCount
-	}
-	return stats{
-		repos:         fmt.Sprint(u.Repositories.TotalCount),
-		stars:         fmt.Sprint(stars),
-		contributions: fmt.Sprint(u.ContributionsCollection.ContributionCalendar.TotalContributions),
-		followers:     fmt.Sprint(u.Followers.TotalCount),
-	}
 }
 
 func check(err error) {
