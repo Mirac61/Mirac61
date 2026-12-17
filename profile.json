@@ -2,7 +2,7 @@
   "username": "Mirac61",
   "name": "Mirac Sancak",
   "tagline": "Softwaretechnik · HS Esslingen · 5. Semester · Raum Stuttgart",
- "intro": "Ich entwickle APIs und Backend-Systeme mit Go und Java/Spring Boot, von der Authentifizierung bis zum Docker-Deployment. In eigenen Projekten baue ich zudem systemnahe Entwicklertools, darunter einen Code-Editor mit Vim-Motions und eine Unix-Shell in C++. Aktuell suche ich eine Werkstudentenstelle; für ein Praxissemester bin ich ab dem Sommersemester 2027 verfügbar."
+ "intro": "Ich entwickle APIs und Backend-Systeme mit Go und Java/Spring Boot, von der Authentifizierung bis zum Docker-Deployment. In eigenen Projekten baue ich zudem systemnahe Entwicklertools, darunter einen Code-Editor mit Vim-Motions und eine Unix-Shell in C++. Aktuell suche ich eine Werkstudentenstelle; für ein Praxissemester bin ich ab dem Sommersemester 2027 verfügbar.",
   "status": [
     {
       "key": "Werkstudent",
