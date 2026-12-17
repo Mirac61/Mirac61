@@ -18,7 +18,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Mirac61/ayaz">
-        <img src="https://raw.githubusercontent.com/Mirac61/ayaz/main/docs/media/terminal.png" width="100%" alt="ayaz Preview" />
+        <img width="100%" alt="ayaz Preview" src="https://github.com/user-attachments/assets/1a74354f-db4f-46f8-b21a-e0646d264080" />
       </a>
       <br />
       <h3><a href="https://github.com/Mirac61/ayaz">ayaz ↗</a></h3>
