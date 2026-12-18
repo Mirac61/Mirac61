@@ -63,11 +63,28 @@
 
 ## Skills
 
-<p>
-  <img src="https://skillicons.dev/icons?i=go,ts,js,cpp,kotlin,bash,react,vue,spring,css&theme=dark&perline=10" alt="Tech Stack" />
-</p>
+**Languages**  
+![Go](https://img.shields.io/badge/Go-1e1b4b?style=flat&logo=go&logoColor=A78BFA)
+![TypeScript](https://img.shields.io/badge/TypeScript-1e1b4b?style=flat&logo=typescript&logoColor=A78BFA)
+![JavaScript](https://img.shields.io/badge/JavaScript-1e1b4b?style=flat&logo=javascript&logoColor=A78BFA)
+![Kotlin](https://img.shields.io/badge/Kotlin-1e1b4b?style=flat&logo=kotlin&logoColor=A78BFA)
+![C++](https://img.shields.io/badge/C++-1e1b4b?style=flat&logo=cplusplus&logoColor=A78BFA)
+![Bash](https://img.shields.io/badge/Bash-1e1b4b?style=flat&logo=gnubash&logoColor=A78BFA)
 
-<kbd>templ</kbd> <kbd>Wails v3</kbd> <kbd>Keycloak</kbd>
+**Frameworks & Libraries**  
+![React](https://img.shields.io/badge/React-1e1b4b?style=flat&logo=react&logoColor=A78BFA)
+![Vue](https://img.shields.io/badge/Vue.js-1e1b4b?style=flat&logo=vuedotjs&logoColor=A78BFA)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-1e1b4b?style=flat&logo=springboot&logoColor=A78BFA)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-1e1b4b?style=flat&logo=jetpackcompose&logoColor=A78BFA)
+![Wails v3](https://img.shields.io/badge/Wails%20v3-1e1b4b?style=flat&logo=go&logoColor=A78BFA)
+![templ](https://img.shields.io/badge/templ-1e1b4b?style=flat&logo=go&logoColor=A78BFA)
+
+**Infrastructure & Auth**  
+![Docker](https://img.shields.io/badge/Docker-1e1b4b?style=flat&logo=docker&logoColor=A78BFA)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1e1b4b?style=flat&logo=postgresql&logoColor=A78BFA)
+![Keycloak](https://img.shields.io/badge/Keycloak-1e1b4b?style=flat&logo=keycloak&logoColor=A78BFA)
+![Git](https://img.shields.io/badge/Git-1e1b4b?style=flat&logo=git&logoColor=A78BFA)
+
 
 <div align="center">
 <img src="https://www.gitskins.com/readme-assets/resume-wave-footer.svg" width="100%" alt="" />
