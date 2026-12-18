@@ -52,7 +52,7 @@
     <td width="50%" valign="top">
       <p align="center">
         <a href="https://github.com/Mirac61/mysh">
-          <img width="100%" alt="mysh Preview" src="https://github.com/user-attachments/assets/8d51a30a-7cc7-4be7-9ced-4cfdd4ac52f2" />
+          <img width="100%" alt="mysh Preview" src="https://github.com/Mirac61/mysh/blob/master/assets/mysh_16_9.gif" />
         </a>
       </p>
       <h3><a href="https://github.com/Mirac61/mysh">mysh ↗</a></h3>
