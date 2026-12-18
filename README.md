@@ -1,13 +1,11 @@
 <div align="center">
 <img src="https://www.gitskins.com/readme-assets/resume-wave.svg" width="100%" alt="" />
-<h1>Mirac61</h1>
-<p><b>Software Engineering Student @ Hochschule Esslingen (5th Semester)</b></p>
-<p>
-  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=Go+%C2%B7+TypeScript+%C2%B7+React+%C2%B7+Vue;Full-Stack+Web+Apps+%26+Developer+Tools;Open+to+Working+Student+%26+Internship+Roles" alt="Typing SVG" />
-</p>
+<h1>Mirac Sancak</h1>
+<p><b>Software Engineering Student @ Hochschule Esslingen</b></p>
+<p>Full-Stack Web Apps &amp; Developer Tools · Open to Working Student &amp; Internship Roles</p>
 <p>
   <img src="https://img.shields.io/badge/Location-Plochingen%2C%20DE-4c1d95?style=flat&amp;labelColor=1e1b4b&amp;logo=googlemaps&amp;logoColor=white" alt="Location: Plochingen, DE" />
-  <a href="mailto:mi.sancak@proton.me"><img src="https://img.shields.io/badge/Email-Contact%20Me-7c3aed?style=flat&amp;labelColor=1e1b4b&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+  <a href="mailto:mi.sancak@proton.me"><img src="https://img.shields.io/badge/Email-Contact%20Me-7c3aed?style=flat&amp;labelColor=1e1b4b&amp;logo=protonmail&amp;logoColor=white" alt="Email" /></a>
   <a href="https://linkedin.com/in/mirac-ibrahim-sancak-47917238b"><img src="https://img.shields.io/badge/LinkedIn-Connect-4c1d95?style=flat&amp;labelColor=1e1b4b&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
 </p>
 </div>
@@ -41,6 +39,7 @@
     <td width="50%" valign="top">
       <p align="center">
         <a href="https://github.com/Mirac61/activitytracker">
+          <!-- TODO: URL durch einen UI-Screenshot der Android-App ersetzen -->
           <img height="220" alt="activitytracker Preview" src="https://github.com/user-attachments/assets/05e123cc-83e5-4376-b653-e6ca35dd8025" />
         </a>
       </p>
@@ -76,15 +75,14 @@
 ![Vue](https://img.shields.io/badge/Vue.js-1e1b4b?style=flat&logo=vuedotjs&logoColor=A78BFA)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-1e1b4b?style=flat&logo=springboot&logoColor=A78BFA)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-1e1b4b?style=flat&logo=jetpackcompose&logoColor=A78BFA)
-![Wails v3](https://img.shields.io/badge/Wails%20v3-1e1b4b?style=flat&logo=go&logoColor=A78BFA)
-![templ](https://img.shields.io/badge/templ-1e1b4b?style=flat&logo=go&logoColor=A78BFA)
+![Wails v3](https://img.shields.io/badge/Wails%20v3-1e1b4b?style=flat)
+![templ](https://img.shields.io/badge/templ-1e1b4b?style=flat)
 
 **Infrastructure & Auth**  
 ![Docker](https://img.shields.io/badge/Docker-1e1b4b?style=flat&logo=docker&logoColor=A78BFA)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1e1b4b?style=flat&logo=postgresql&logoColor=A78BFA)
 ![Keycloak](https://img.shields.io/badge/Keycloak-1e1b4b?style=flat&logo=keycloak&logoColor=A78BFA)
 ![Git](https://img.shields.io/badge/Git-1e1b4b?style=flat&logo=git&logoColor=A78BFA)
-
 
 <div align="center">
 <img src="https://www.gitskins.com/readme-assets/resume-wave-footer.svg" width="100%" alt="" />
