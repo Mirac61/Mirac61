@@ -41,8 +41,7 @@
     <td width="50%" valign="top">
       <p align="center">
         <a href="https://github.com/Mirac61/activitytracker">
-          <img height="220" alt="activitytracker Preview" 
-            <img width="100%" alt="activitytracker" src="https://github.com/user-attachments/assets/05e123cc-83e5-4376-b653-e6ca35dd8025" />
+          <img height="220" alt="activitytracker Preview" src="https://github.com/user-attachments/assets/05e123cc-83e5-4376-b653-e6ca35dd8025" />
         </a>
       </p>
       <h3><a href="https://github.com/Mirac61/activitytracker">activitytracker ↗</a></h3>
@@ -52,7 +51,7 @@
     <td width="50%" valign="top">
       <p align="center">
         <a href="https://github.com/Mirac61/mysh">
-          <img width="100%" alt="mysh Preview" src="https://github.com/Mirac61/mysh/blob/master/assets/mysh_16_9.gif" />
+          <img height="220" alt="mysh Preview" src="https://raw.githubusercontent.com/Mirac61/mysh/master/assets/mysh_16_9.gif" />
         </a>
       </p>
       <h3><a href="https://github.com/Mirac61/mysh">mysh ↗</a></h3>
@@ -61,7 +60,6 @@
     </td>
   </tr>
 </table>
-
 
 ## Skills
 
