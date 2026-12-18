@@ -5,7 +5,7 @@ on:
     - cron: "17 4 * * *"
   workflow_dispatch:
   push:
-    paths: ["main.go", "profile.json", "logos/**"]
+    paths: ["main.go", "profile.json"]
 
 permissions:
   contents: write
