@@ -1,9 +1,5 @@
 <!-- Wird aus profile.json erzeugt. Änderungen dort machen, nicht hier. -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
-  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg">
-  <img src="dark_mode.svg" width="100%" alt="Mirac Sancak: Softwaretechnik · HS Esslingen · 5. Semester · Raum Stuttgart">
-</picture>
+<h1 align="center">Mirac Sancak</h1>
 
 <p align="center">
 <strong>Backend-Entwicklung mit Go &amp; Java</strong><br>

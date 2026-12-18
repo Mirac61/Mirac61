@@ -1,18 +1,6 @@
 {
-  "username": "Mirac61",
   "name": "Mirac Sancak",
   "tagline": "Softwaretechnik · HS Esslingen · 5. Semester · Raum Stuttgart",
- "intro": "Ich entwickle APIs und Backend-Systeme mit Go und Java/Spring Boot, von der Authentifizierung bis zum Docker-Deployment. In eigenen Projekten baue ich zudem systemnahe Entwicklertools, darunter einen Code-Editor mit Vim-Motions und eine Unix-Shell in C++. Aktuell suche ich eine Werkstudentenstelle; für ein Praxissemester bin ich ab dem Sommersemester 2027 verfügbar.",
-  "status": [
-    {
-      "key": "Werkstudent",
-      "value": "ab sofort"
-    },
-    {
-      "key": "Praxissemester",
-      "value": "SS 2027"
-    }
-  ],
   "stack": [
     {
       "key": "Backend",
@@ -34,7 +22,6 @@
   "projects": [
     {
       "name": "VentoryGo",
-      "lang": "Go",
       "url": "https://github.com/Mirac61/VentoryGo",
       "icon": "icons/ventorygo.png",
       "desc": "Selbst gehostete Rechnungsverwaltung mit Go-API und React-Frontend.",
@@ -43,7 +30,6 @@
     },
     {
       "name": "Ayaz",
-      "lang": "Go",
       "url": "https://github.com/Mirac61/Ayaz",
       "icon": "icons/ayaz.png",
       "desc": "Code-Editor mit Vim-Motions, Markdown-/PDF-Ansicht und Terminal.",
@@ -52,7 +38,6 @@
     },
     {
       "name": "mysh",
-      "lang": "C++",
       "url": "https://github.com/Mirac61/mysh",
       "icon": "icons/mysh.svg",
       "desc": "Unix-Shell in C++ mit Pipes, I/O-Umleitung und farbiger Ausgabe.",
@@ -61,7 +46,6 @@
     },
     {
       "name": "activitytracker",
-      "lang": "Kotlin",
       "url": "https://github.com/Mirac61/activitytracker",
       "desc": "Offline-fähiger Android-Tracker mit Spring Boot und Keycloak (Teamprojekt).",
       "tags": "Kotlin · Spring Boot · Keycloak",
@@ -69,18 +53,14 @@
     },
     {
       "name": "yawntest",
-      "lang": "Go",
       "url": "https://github.com/Mirac61/yawntest",
-      "icon": "icons/yawntest.svg",
       "desc": "Test-Generator für Go-Code.",
       "tags": "Go · Tests",
       "featured": false
     },
     {
       "name": "Lifelog",
-      "lang": "Go",
       "url": "https://github.com/Mirac61/Lifelog",
-      "icon": "icons/lifelog.svg",
       "desc": "Persönliches Daten-Dashboard mit Go-Backend, htmx und SQLite.",
       "tags": "Go · htmx · SQLite",
       "featured": false
@@ -99,6 +79,5 @@
     }
   ],
   "headline": "Backend-Entwicklung mit Go & Java",
-  "available": "Werkstudent ab sofort · Praxissemester ab SS 2027",
-  "stackline": "Go · Java · Spring Boot · C++ · Kotlin · PostgreSQL · SQLite · Docker · Keycloak · CI/CD"
+  "available": "Werkstudent ab sofort · Praxissemester ab SS 2027"
 }
