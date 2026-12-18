@@ -7,8 +7,8 @@
 </p>
 <p>
   <img src="https://img.shields.io/badge/Location-Plochingen%2C%20DE-4c1d95?style=flat&amp;labelColor=1e1b4b&amp;logo=googlemaps&amp;logoColor=white" alt="Location: Plochingen, DE" />
-  <a href="mailto:deine.email@beispiel.de"><img src="https://img.shields.io/badge/Email-Contact%20Me-7c3aed?style=flat&amp;labelColor=1e1b4b&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
-  <a href="https://linkedin.com/in/DEIN-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-4c1d95?style=flat&amp;labelColor=1e1b4b&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mi.sancak@proton.me"><img src="https://img.shields.io/badge/Email-Contact%20Me-7c3aed?style=flat&amp;labelColor=1e1b4b&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+  <a href="https://linkedin.com/in/mirac-ibrahim-sancak-47917238b"><img src="https://img.shields.io/badge/LinkedIn-Connect-4c1d95?style=flat&amp;labelColor=1e1b4b&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
 </p>
 </div>
 
