@@ -17,19 +17,21 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Mirac61/ayaz">
-        <img width="100%" alt="ayaz Preview" src="https://github.com/user-attachments/assets/1a74354f-db4f-46f8-b21a-e0646d264080" />
-      </a>
-      <br />
+      <p align="center">
+        <a href="https://github.com/Mirac61/ayaz">
+          <img height="220" alt="ayaz Preview" src="https://github.com/user-attachments/assets/1a74354f-db4f-46f8-b21a-e0646d264080" />
+        </a>
+      </p>
       <h3><a href="https://github.com/Mirac61/ayaz">ayaz ↗</a></h3>
       <p>Neovim-style code editor with built-in terminal &amp; PDF/Markdown viewer.</p>
       <p><code>Go</code> <code>Wails v3</code> <code>TypeScript</code> <code>CodeMirror 6</code></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Mirac61/VentoryGo">
-        <img src="https://raw.githubusercontent.com/Mirac61/VentoryGo/main/docs/screenshots/editor.png" width="100%" alt="VentoryGo Preview" />
-      </a>
-      <br />
+      <p align="center">
+        <a href="https://github.com/Mirac61/VentoryGo">
+          <img height="220" alt="VentoryGo Preview" src="https://raw.githubusercontent.com/Mirac61/VentoryGo/main/docs/screenshots/editor.png" />
+        </a>
+      </p>
       <h3><a href="https://github.com/Mirac61/VentoryGo">VentoryGo ↗</a></h3>
       <p>Self-hosted invoicing web app with Go REST backend and React frontend.</p>
       <p><code>Go</code> <code>React</code> <code>TypeScript</code></p>
@@ -37,25 +39,29 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Mirac61/activitytracker">
-        <img src="https://raw.githubusercontent.com/Mirac61/activitytracker/main/PFAD-ZUM-BILD.png" width="100%" alt="activitytracker Preview" />
-      </a>
-      <br />
+      <p align="center">
+        <a href="https://github.com/Mirac61/activitytracker">
+          <img height="220" alt="activitytracker Preview" 
+            <img width="100%" alt="activitytracker" src="https://github.com/user-attachments/assets/05e123cc-83e5-4376-b653-e6ca35dd8025" />
+        </a>
+      </p>
       <h3><a href="https://github.com/Mirac61/activitytracker">activitytracker ↗</a></h3>
       <p>Offline-first Android &amp; Spring Boot tracker with Keycloak auth.</p>
       <p><code>Kotlin</code> <code>Spring Boot</code> <code>Keycloak</code></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Mirac61/mysh">
-        <img src="https://github.com/user-attachments/assets/8d51a30a-7cc7-4be7-9ced-4cfdd4ac52f2" width="100%" alt="mysh Preview" />
-      </a>
-      <br />
+      <p align="center">
+        <a href="https://github.com/Mirac61/mysh">
+          <img width="100%" alt="mysh Preview" src="https://github.com/user-attachments/assets/8d51a30a-7cc7-4be7-9ced-4cfdd4ac52f2" />
+        </a>
+      </p>
       <h3><a href="https://github.com/Mirac61/mysh">mysh ↗</a></h3>
       <p>Lightweight Unix shell with pipes, I/O redirection &amp; colored output.</p>
       <p><code>C++</code> <code>POSIX</code></p>
     </td>
   </tr>
 </table>
+
 
 ## Skills
 
