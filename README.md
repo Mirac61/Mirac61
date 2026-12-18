@@ -1,59 +1,89 @@
-<!-- Wird aus profile.json erzeugt. Änderungen dort machen, nicht hier. -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
-  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg">
-  <img src="dark_mode.svg" width="100%" alt="Mirac Sancak: Softwaretechnik · HS Esslingen · 5. Semester · Raum Stuttgart">
-</picture>
-
-<p align="center">
-<strong>Backend-Entwicklung mit Go &amp; Java</strong><br>
-Softwaretechnik · HS Esslingen · 5. Semester · Raum Stuttgart<br>
-Werkstudent ab sofort · Praxissemester ab SS 2027
+<div align="center">
+<img src="https://www.gitskins.com/readme-assets/resume-wave.svg" width="100%" alt="" />
+<h1>Mirac Sancak</h1>
+<p><b>Software Engineering Student @ Hochschule Esslingen</b></p>
+<p>Full-Stack Web Apps &amp; Developer Tools · Open to Working Student &amp; Internship Roles</p>
+<p>
+  <img src="https://img.shields.io/badge/Location-Plochingen%2C%20DE-4c1d95?style=flat&amp;labelColor=1e1b4b&amp;logo=googlemaps&amp;logoColor=white" alt="Location: Plochingen, DE" />
+  <a href="mailto:mi.sancak@proton.me"><img src="https://img.shields.io/badge/Email-Contact%20Me-7c3aed?style=flat&amp;labelColor=1e1b4b&amp;logo=protonmail&amp;logoColor=white" alt="Email" /></a>
+  <a href="https://linkedin.com/in/mirac-ibrahim-sancak-47917238b"><img src="https://img.shields.io/badge/LinkedIn-Connect-4c1d95?style=flat&amp;labelColor=1e1b4b&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
 </p>
+</div>
 
-<p align="center">
-<img src="icons/email.svg" width="16" height="16" align="absmiddle" alt=""> [mi.sancak@proton.me](mailto:mi.sancak@proton.me) · <img src="icons/linkedin.svg" width="16" height="16" align="absmiddle" alt=""> [LinkedIn](https://www.linkedin.com/in/mirac-ibrahim-sancak-47917238b)
-</p>
+## Projects
 
-## Ausgewählte Projekte
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center">
+        <a href="https://github.com/Mirac61/ayaz">
+          <img height="220" alt="ayaz Preview" src="https://github.com/user-attachments/assets/1a74354f-db4f-46f8-b21a-e0646d264080" />
+        </a>
+      </p>
+      <h3><a href="https://github.com/Mirac61/ayaz">ayaz ↗</a></h3>
+      <p>Neovim-style code editor with built-in terminal &amp; PDF/Markdown viewer.</p>
+      <p><code>Go</code> <code>Wails v3</code> <code>TypeScript</code> <code>CodeMirror 6</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center">
+        <a href="https://github.com/Mirac61/VentoryGo">
+          <img height="220" alt="VentoryGo Preview" src="https://raw.githubusercontent.com/Mirac61/VentoryGo/main/docs/screenshots/editor.png" />
+        </a>
+      </p>
+      <h3><a href="https://github.com/Mirac61/VentoryGo">VentoryGo ↗</a></h3>
+      <p>Self-hosted invoicing web app with Go REST backend and React frontend.</p>
+      <p><code>Go</code> <code>React</code> <code>TypeScript</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center">
+        <a href="https://github.com/Mirac61/activitytracker">
+          <!-- TODO: URL durch einen UI-Screenshot der Android-App ersetzen -->
+          <img height="220" alt="activitytracker Preview" src="https://github.com/user-attachments/assets/05e123cc-83e5-4376-b653-e6ca35dd8025" />
+        </a>
+      </p>
+      <h3><a href="https://github.com/Mirac61/activitytracker">activitytracker ↗</a></h3>
+      <p>Offline-first Android &amp; Spring Boot tracker with Keycloak auth.</p>
+      <p><code>Kotlin</code> <code>Spring Boot</code> <code>Keycloak</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center">
+        <a href="https://github.com/Mirac61/mysh">
+          <img height="220" alt="mysh Preview" src="https://raw.githubusercontent.com/Mirac61/mysh/master/assets/mysh_16_9.gif" />
+        </a>
+      </p>
+      <h3><a href="https://github.com/Mirac61/mysh">mysh ↗</a></h3>
+      <p>Lightweight Unix shell with pipes, I/O redirection &amp; colored output.</p>
+      <p><code>C++</code> <code>POSIX</code></p>
+    </td>
+  </tr>
+</table>
 
-<h3><a href="https://github.com/Mirac61/VentoryGo"><img src="icons/ventorygo.png" width="20" height="20" align="absmiddle" alt=""> VentoryGo</a></h3>
+## Skills
 
-Selbst gehostete Rechnungsverwaltung mit Go-API und React-Frontend.
+**Languages**<br>
+![Go](https://img.shields.io/badge/Go-1e1b4b?style=flat&logo=go&logoColor=A78BFA)
+![TypeScript](https://img.shields.io/badge/TypeScript-1e1b4b?style=flat&logo=typescript&logoColor=A78BFA)
+![JavaScript](https://img.shields.io/badge/JavaScript-1e1b4b?style=flat&logo=javascript&logoColor=A78BFA)
+![Kotlin](https://img.shields.io/badge/Kotlin-1e1b4b?style=flat&logo=kotlin&logoColor=A78BFA)
+![C++](https://img.shields.io/badge/C++-1e1b4b?style=flat&logo=cplusplus&logoColor=A78BFA)
+![Bash](https://img.shields.io/badge/Bash-1e1b4b?style=flat&logo=gnubash&logoColor=A78BFA)
 
-`Go` `Gin` `React`
+**Frameworks & Libraries**<br>
+![React](https://img.shields.io/badge/React-1e1b4b?style=flat&logo=react&logoColor=A78BFA)
+![Vue](https://img.shields.io/badge/Vue.js-1e1b4b?style=flat&logo=vuedotjs&logoColor=A78BFA)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-1e1b4b?style=flat&logo=springboot&logoColor=A78BFA)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-1e1b4b?style=flat&logo=jetpackcompose&logoColor=A78BFA)
+![Wails v3](https://img.shields.io/badge/Wails%20v3-1e1b4b?style=flat)
+![templ](https://img.shields.io/badge/templ-1e1b4b?style=flat)
 
----
+**Infrastructure & Auth**<br>
+![Docker](https://img.shields.io/badge/Docker-1e1b4b?style=flat&logo=docker&logoColor=A78BFA)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1e1b4b?style=flat&logo=postgresql&logoColor=A78BFA)
+![Keycloak](https://img.shields.io/badge/Keycloak-1e1b4b?style=flat&logo=keycloak&logoColor=A78BFA)
+![Git](https://img.shields.io/badge/Git-1e1b4b?style=flat&logo=git&logoColor=A78BFA)
 
-<h3><a href="https://github.com/Mirac61/Ayaz"><img src="icons/ayaz.png" width="20" height="20" align="absmiddle" alt=""> Ayaz</a></h3>
-
-Code-Editor mit Vim-Motions, Markdown-/PDF-Ansicht und Terminal.
-
-`Go` `Wails v3`
-
----
-
-<h3><a href="https://github.com/Mirac61/mysh"><img src="icons/mysh.svg" width="20" height="20" align="absmiddle" alt=""> mysh</a></h3>
-
-Unix-Shell in C++ mit Pipes, I/O-Umleitung und farbiger Ausgabe.
-
-`C++` `Pipes` `Umleitung`
-
----
-
-<h3><a href="https://github.com/Mirac61/activitytracker">activitytracker</a></h3>
-
-Offline-fähiger Android-Tracker mit Spring Boot und Keycloak (Teamprojekt).
-
-`Kotlin` `Spring Boot` `Keycloak`
-
----
-
-## Technischer Schwerpunkt
-
-**Backend**  `Go` · `Java / Spring Boot`<br>
-**Außerdem**  `C++` · `Kotlin`<br>
-**Daten**  `PostgreSQL` · `SQLite`<br>
-**Tools**  `Docker` · `Keycloak` · `CI/CD`<br>
-
-Weitere Projekte: [yawntest](https://github.com/Mirac61/yawntest) · [Lifelog](https://github.com/Mirac61/Lifelog)
+<div align="center">
+<img src="https://www.gitskins.com/readme-assets/resume-wave-footer.svg" width="100%" alt="" />
+</div>
